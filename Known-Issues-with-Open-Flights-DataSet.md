@@ -1,2 +1,3 @@
 - OpenFlights Routes dataset contains airports that aren't present in the Airports dataset
 - There is a single loop route, which is not correct
+- There are exactly 11 routes which have layovers, I will drop them and handle layovers via Graph Model
